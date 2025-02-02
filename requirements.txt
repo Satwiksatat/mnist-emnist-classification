@@ -1,0 +1,7 @@
+tensorflow>=2.12
+numpy
+matplotlib
+pandas
+opencv-python
+scikit-learn
+h5py
